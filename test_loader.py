@@ -1,3 +1,4 @@
+
 from loader import load_schedule
 
 cases = [
@@ -8,6 +9,10 @@ cases = [
         "startAt": "2026-12-16T20:00:00+03:00"
     }),
     ("Нет времени", {"title": "Ночное наблюдение"}),
+    ("Одинаковые поля", {
+        "startsAt": "2026-12-16T19:30:00+03:00",
+        "startAt": "2026-12-16T19:30:00+03:00"
+    }),
 ]
 
 for name, data in cases:
